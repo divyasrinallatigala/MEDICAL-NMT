@@ -31,7 +31,7 @@ graph TD
     D --> E[Translation: NLLB-200 Telugu]
     E --> F[Output: Simplified English + Telugu]
 
-    style A fill:#f9f,stroke:#333,stroke-width:2px
+    style A fill:#bbf,stroke:#333,stroke-width:2px
     style F fill:#bbf,stroke:#333,stroke-width:2px
 ```
 
