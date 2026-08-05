@@ -1,0 +1,9 @@
+torch
+gradio==5.23.3
+transformers
+sentencepiece
+huggingface_hub
+pymupdf
+pytesseract
+pillow
+accelerate
