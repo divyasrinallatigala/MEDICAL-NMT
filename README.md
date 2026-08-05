@@ -31,8 +31,13 @@ graph TD
     D --> E[Translation: NLLB-200 Telugu]
     E --> F[Output: Simplified English + Telugu]
 
-    style A fill:#bbf,stroke:#333,stroke-width:2px
-    style F fill:#bbf,stroke:#333,stroke-width:2px
+    %% High-contrast accessible color styling
+    style A fill:#1e3a8a,stroke:#0d9488,stroke-width:2px,color:#fff
+    style B fill:#0f172a,stroke:#334155,stroke-width:1px,color:#fff
+    style C fill:#0f172a,stroke:#334155,stroke-width:1px,color:#fff
+    style D fill:#0f172a,stroke:#334155,stroke-width:1px,color:#fff
+    style E fill:#0f172a,stroke:#334155,stroke-width:1px,color:#fff
+    style F fill:#0d9488,stroke:#1e3a8a,stroke-width:2px,color:#fff
 ```
 
 ### Pipeline Steps
