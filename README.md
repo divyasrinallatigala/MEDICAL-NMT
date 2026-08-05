@@ -23,18 +23,32 @@ to understand. NMS solves this by:
 
 ---
 
-##  System Architecture
-Input (PDF / Image / Text)
-↓
-OCR Extraction (PyMuPDF / pytesseract)
-↓
-flan-t5-base Simplification
-↓
-UMLS Jargon Resolver (145 entries + 100+ manual corrections)
-↓
-NLLB-200 Telugu Translation
-↓
-Output: Simplified English + Telugu
+```mermaid
+graph TD
+    A[Input: PDF / Image / Text] --> B[OCR Extraction: PyMuPDF / pytesseract]
+    B --> C[Simplification: flan-t5-base]
+    C --> D[UMLS Jargon Resolver:<br>145 entries + 100+ manual corrections]
+    D --> E[Translation: NLLB-200 Telugu]
+    E --> F[Output: Simplified English + Telugu]
+
+    style A fill:#f9f,stroke:#333,stroke-width:2px
+    style F fill:#bbf,stroke:#333,stroke-width:2px
+```
+
+### Pipeline Steps
+
+1. **Input Phase**
+   * Accepts medical documents in PDF, image, or raw text formats.
+2. **OCR Extraction**
+   * Extracts text from visual formats using `PyMuPDF` and `pytesseract`.
+3. **Simplification**
+   * Simplifies complex medical narratives using the `flan-t5-base` language model.
+4. **Medical Jargon Resolution**
+   * Maps terms using a UMLS Jargon Resolver containing 145 core entries and over 100 manual text corrections.
+5. **Language Translation**
+   * Translates the simplified content using the `NLLB-200` model specifically fine-tuned/targeted for Telugu.
+6. **Final Output**
+   * Delivers the finalized, easy-to-read content in both **Simplified English** and **Telugu**.
 ---
 
 ## 📊 Evaluation Results
